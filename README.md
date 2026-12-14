@@ -6,7 +6,7 @@ Thalify is an installable web app (a PWA). It works on Android, iPhone and
 desktop, offline, with no app store. Data is saved on each person's own device.
 
 ## How people install it
-- **Android (Chrome):** open the link → tap **Install app** in the header,
+- **Android (Chrome):** open the link (https://codesofdevashish.github.io/Thalify/) → tap **Install app** in the header,
   or ⋮ menu → **Install app / Add to Home screen**.
 - **iPhone (Safari):** open the link → Share ⬆ → **Add to Home Screen**.
 
